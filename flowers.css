@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f5f8fa;
+    color: #333;
+}
+
+header {
+    background-color: #ff66b2;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #ff3399;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 18px;
+    font-style: italic;
+}
+
+.flower-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.flower-card {
+    background-color: white;
+    border: 1px solid #f0f0f0;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    width: 250px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flower-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.flower-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.flower-card h2 {
+    font-size: 24px;
+    margin: 15px 0;
+    color: #e91e63;
+    font-weight: bold;
+}
+
+.flower-card p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.flower-card button {
+    background-color: #ff66b2;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    font-weight: bold;
+}
+
+.flower-card button:hover {
+    background-color: #ff3399;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ff66b2;
+    color: white;
+    margin-top: 40px;
+    font-size: 14px;
+}
